@@ -27,7 +27,9 @@ public class App {
 
         System.out.println("\n--- Registrerad Elev ---");
         nyElev.skrivUtInfo();
-
+        
+        sc.nextLine();
+    
         sc.close();
     }
 }
